@@ -1,2 +1,2 @@
 # Gene-DNA_Database-Management-System
-A C#, windows form and SQL Server  desktop application for managing biological data.
+C# WinForms + SQL Server desktop app with full CRUD, smart search, live dashboard statistics & PDF reporting. Built with zero external libraries.
